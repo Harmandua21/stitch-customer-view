@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF5C00",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#0D0D0D",
+                        "surface": "#1A1A1A",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark text-slate-100 font-display">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden pb-32">
+<!-- Header -->
+<header class="sticky top-0 z-50 flex items-center justify-between bg-background-dark/80 backdrop-blur-md p-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined cursor-pointer text-slate-100" onclick="window.history.back()">arrow_back</span>
+<h1 class="text-lg font-bold tracking-tight text-slate-100">Your Matches</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-surface">
+<span class="material-symbols-outlined text-slate-100 text-xl">share</span>
+</button>
+</div>
+</header>
+<!-- Outfit Preview Strip -->
+<section class="flex h-[140px] w-full border-y border-white/5 bg-surface overflow-hidden">
+<!-- Left: User Outfit -->
+<div class="relative w-[45%] bg-cover bg-center" data-alt="User in a stylish smart casual outfit" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAUuofZbuf-o8b_Qe2_ns82Ijlj0sYK--5SC4lJW3keIVSPidrFMa-ToBadsk0Dk4x8GS7FT3gGrf2lEMJJdi46xAm-7vf7JDQ6mjbnVtqDFUKLCnbRcJ2UhdpGMa_ZNKX3DQqUJ7u77BC6JKIw9WC47jlOkO0nxU7y5UTfkjRCwaCnJ41XzY516OO5V2GBYJn5jn6D6FbQEbjCSQK8UWqvG-ujuW2hhnMFksMIMgf5kA3ms1E0TtTfJHeIAPTkQCIrT9slQNYHl1o');">
+<div class="absolute inset-0 bg-black/30"></div>
+<div class="absolute bottom-3 left-3 rounded-full bg-primary px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white">
+                    Your Look
+                </div>
+</div>
+<!-- Divider with AI Icon -->
+<div class="relative flex w-[2px] items-center justify-center bg-white/10">
+<div class="absolute z-10 flex h-8 w-8 items-center justify-center rounded-full border-2 border-primary bg-background-dark shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1">auto_awesome</span>
+</div>
+</div>
+<!-- Right: AI Analysis -->
+<div class="flex flex-1 flex-col justify-center gap-2 p-3 bg-surface">
+<div class="flex items-center gap-2">
+<div class="flex -space-x-1">
+<div class="h-4 w-4 rounded-full border border-white/10 bg-[#E5DACE]"></div>
+<div class="h-4 w-4 rounded-full border border-white/10 bg-[#2C3E50]"></div>
+<div class="h-4 w-4 rounded-full border border-white/10 bg-[#BDC3C7]"></div>
+</div>
+<span class="text-[10px] text-slate-400 font-medium uppercase tracking-tight">Color Palette</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<p class="text-xs font-semibold text-slate-200">Style: <span class="text-slate-400 font-normal">Smart Casual</span></p>
+<p class="text-xs font-semibold text-slate-200">Occasion: <span class="text-slate-400 font-normal">Day Out</span></p>
+</div>
+<p class="text-[11px] italic text-primary font-medium">✦ Analyzing...</p>
+</div>
+</section>
+<!-- Confidence Banner -->
+<div class="mx-4 mt-4">
+<div class="flex items-center justify-between rounded-xl border border-primary/20 bg-primary/10 p-4">
+<p class="max-w-[70%] text-sm font-medium leading-snug text-slate-100">Found 8 perfect matches from 12 local stores</p>
+<div class="rounded-lg bg-primary px-3 py-1.5 text-xs font-bold text-white shadow-sm">
+                    94% match
+                </div>
+</div>
+</div>
+<!-- Match Score Tabs -->
+<div class="mt-6 flex gap-2 overflow-x-auto px-4 pb-2 no-scrollbar">
+<button class="flex shrink-0 items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-xs font-bold text-white">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1">auto_awesome</span> Best Match
+            </button>
+<button class="flex shrink-0 items-center gap-1.5 rounded-full bg-surface border border-white/5 px-4 py-2 text-xs font-bold text-slate-400">
+<span class="material-symbols-outlined text-sm">payments</span> Budget
+            </button>
+<button class="flex shrink-0 items-center gap-1.5 rounded-full bg-surface border border-white/5 px-4 py-2 text-xs font-bold text-slate-400">
+<span class="material-symbols-outlined text-sm">rocket_launch</span> Fastest
+            </button>
+<button class="flex shrink-0 items-center gap-1.5 rounded-full bg-surface border border-white/5 px-4 py-2 text-xs font-bold text-slate-400">
+<span class="material-symbols-outlined text-sm">star</span> Top Rated
+            </button>
+</div>
+<!-- Recommended Shoes Feed -->
+<section class="mt-4 flex flex-col gap-3 px-4">
+<!-- Card 1 -->
+<div class="flex gap-3 rounded-xl bg-surface p-3 border border-white/5 cursor-pointer" onclick="window.location.href='product.html'">
+<div class="relative flex h-20 w-20 shrink-0 flex-col overflow-hidden rounded-lg">
+<div class="h-1/2 w-full bg-cover bg-center" data-alt="Outfit thumbnail top" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPxSfryxtLWQAWG82xcHTIjP788Obv6w5LUx9yHuIlEmwGTCzFdMTEkXn1AplTnygou4AjXp0bSpdtAKRRtvZHS0NXjHS7vmLM2sljNtPhEKLRxkNpBnLt8FAPUu41jh92oiCx2tefsN2j5lHP4ocl-lVvZDwYA-fgA36bJ2vC7IhnMRd_k10_0uwM7NURjmaT5Bnkek8UUCsPJgSeVeJhhG4hpwMuP9GxYF7EYdMSq0utSVi0m6k0did1B2T__tRmkzcXQIKx2oE');"></div>
+<div class="h-1/2 w-full bg-cover bg-center" data-alt="Shoe thumbnail bottom" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkaHn_iq3fXZWuy2UVnKXdHUdYPkEXDfYULqjQSUv875hiaisV7KLK4QsI937ftCGKaTMTIxhDtOa7mPZtq6tIGt-dW5HrmHVYgR9-FDqqIA6bhEYuPpz2DtJj8a8Dd7925gT0QqFy_DZxJpGTS56-OmEbsDVx-lUJgXu-2wn3LbZHX1qox1564KkcF8FQwGnCwcnsSLf2uqhavOL92hMpKr4C3K5YxXhLj1uhSoaio7Fz_ilOtKpKM7VrrcG_ZQlmknx87VsGFE0');"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="rounded-full bg-primary p-0.5 text-white">
+<span class="material-symbols-outlined text-[14px] font-bold">add</span>
+</div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-1">
+<span class="text-[10px] font-bold text-primary">✦ 94% MATCH</span>
+<h3 class="text-sm font-bold text-slate-100">Nike Air Force 1 Low '07</h3>
+<p class="text-xs text-slate-400 font-medium">NIKE · <span class="text-slate-200">₹7,495</span></p>
+<div class="mt-1 flex flex-wrap gap-1">
+<span class="rounded bg-green-500/10 px-1.5 py-0.5 text-[9px] font-medium text-green-400 border border-green-500/20">✓ Neutral tone pairs well</span>
+</div>
+</div>
+<div class="flex flex-col justify-between items-end">
+<span class="material-symbols-outlined text-slate-500 text-lg">favorite</span>
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-lg">add</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex gap-3 rounded-xl bg-surface p-3 border border-white/5 cursor-pointer" onclick="window.location.href='product.html'">
+<div class="relative flex h-20 w-20 shrink-0 flex-col overflow-hidden rounded-lg">
+<div class="h-1/2 w-full bg-cover bg-center" data-alt="Outfit thumbnail top" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuATa5NQn83qGwB5IyzBPOecGGmxpBra_pBkYkI7edvBpu7tVURLw4xdPWuxU5whQzEtpY1gS5KSRRViD2ZQpkAI3ojUAXYGigELl7w4FWLh8Jn9RTUTrBu4o-NktWjXRgK140UzToBqoPP9f1jHcI8FuC2whzcPADV3gYeZu6jK0G9u1gyiJXQhNKu9MuVM3gavPzzUz6G_ggOGps--nF-MaeYflnUtcQvUkcMG35PAiSwRc2talqOSTtgjrgdgCOb_1x80KErq1CU');"></div>
+<div class="h-1/2 w-full bg-cover bg-center" data-alt="Sneaker thumbnail bottom" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCB5VGz3tFVevRAcwFHtpD8V59Ez-E2z0VFcXYC7nxM8MQGgacNBLgGIEqpzjcy9bgM-s5AiPDRxWfhZIr962nX3NxNN3cw6cMKjgaL3hBYYgaTQ5YgMwpLEcIt1yWtR7YlilmUEtI_bO-Vs5rqURkB8etYCkg9vO14ANE0OOiCFnMCJhrpDvaSOB85jvCFyEDVxjsTgcznd9dSkKTAiFPE0QQzK7vqRxc5gtWb3s676VlMsC36z7LUaa1IbLfnnllNNRGCqcuxa2Q');"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="rounded-full bg-primary p-0.5 text-white">
+<span class="material-symbols-outlined text-[14px] font-bold">add</span>
+</div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-1">
+<span class="text-[10px] font-bold text-primary">✦ 89% MATCH</span>
+<h3 class="text-sm font-bold text-slate-100">New Balance 550 White</h3>
+<p class="text-xs text-slate-400 font-medium">NEW BALANCE · <span class="text-slate-200">₹11,999</span></p>
+<div class="mt-1 flex flex-wrap gap-1">
+<span class="rounded bg-green-500/10 px-1.5 py-0.5 text-[9px] font-medium text-green-400 border border-green-500/20">✓ Complementary texture</span>
+</div>
+</div>
+<div class="flex flex-col justify-between items-end">
+<span class="material-symbols-outlined text-slate-500 text-lg">favorite</span>
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-lg">add</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex gap-3 rounded-xl bg-surface p-3 border border-white/5 cursor-pointer" onclick="window.location.href='product.html'">
+<div class="relative flex h-20 w-20 shrink-0 flex-col overflow-hidden rounded-lg">
+<div class="h-1/2 w-full bg-cover bg-center" data-alt="Outfit thumbnail top" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJo4L4ztBg36rh2fCa-IAl1rQ51XroqVprRttEZjkrmLu6wi8yS_quKFmvgE7u1PxZT_aZT73DUcg9hVXRe8qPC5qX3B_vo4_IAY5JiD5gcGjf1y_w3KHp85eNhts9kinGvsYgbWKMcFebYYKJ4v6zbuBtbo3ogsdu8uB3CrHCRbKz5y2wtzM7sS0lx-UUbV_Z-QuKpFMtAR8xo8a9BCfwigPCvKQFWA4L-HDWYcIiCKcWigVTmcV60zl5jvx43nZnbR6p0Sz5TGU');"></div>
+<div class="h-1/2 w-full bg-cover bg-center" data-alt="Canvas shoe thumbnail bottom" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAeJHJ7cmHBpAUZhsRjbe9T7QefK-Az65SXMgJGXZjCMSyadj7s5Ob5FWzJcnsX3V_Kxo1b1pj3t_B2AQcm0nllIVAQp-2WRPAUbhJWZkEmFnAPJCMyKWlfxTsORtt02obKfBokQy8hWgxUANmCALlZn-gqftUXOR5wvJcNUug9EyyFXyh3BEETei_cpZ9IC6w0t2xtR8lvDmaQ58KEHNbKI011mHq1SGUzd92ABzGB0fbVTjNb2MVDvZVCQn_UVGH5KIrH5baO5UE');"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="rounded-full bg-primary p-0.5 text-white">
+<span class="material-symbols-outlined text-[14px] font-bold">add</span>
+</div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-1">
+<span class="text-[10px] font-bold text-primary">✦ 85% MATCH</span>
+<h3 class="text-sm font-bold text-slate-100">Converse Chuck 70 High</h3>
+<p class="text-xs text-slate-400 font-medium">CONVERSE · <span class="text-slate-200">₹5,990</span></p>
+<div class="mt-1 flex flex-wrap gap-1">
+<span class="rounded bg-green-500/10 px-1.5 py-0.5 text-[9px] font-medium text-green-400 border border-green-500/20">✓ Classic silhouette match</span>
+</div>
+</div>
+<div class="flex flex-col justify-between items-end">
+<span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1">favorite</span>
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-lg">add</span>
+</div>
+</div>
+</div>
+<!-- Complete Look Card -->
+<div class="mt-2 overflow-hidden rounded-xl bg-gradient-to-br from-primary/20 to-surface border border-primary/30">
+<div class="flex items-center gap-4 p-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-surface border border-white/5">
+<span class="material-symbols-outlined text-primary">watch</span>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold text-slate-100">Complete the Look</h4>
+<p class="text-xs text-slate-400">Add accessories picked by AI for your style</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Sticky Bottom Button -->
+<div class="fixed bottom-[72px] left-0 right-0 z-40 px-4 pb-4">
+<button class="flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-4 text-sm font-bold text-white shadow-lg shadow-primary/30" onclick="window.location.href='tracking.html'">
+                Add All Matches to Cart · ₹14,990
+            </button>
+</div>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 flex items-center justify-around border-t border-white/5 bg-background-dark/95 backdrop-blur-sm px-4 pb-4 pt-3">
+<a class="flex flex-col items-center gap-1 text-slate-500" href="index.html">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="tracking.html">
+<span class="material-symbols-outlined text-2xl">receipt_long</span>
+<span class="text-[10px] font-medium">Orders</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="ai_recommender.html">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1">search</span>
+<span class="text-[10px] font-bold">Search</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="profile.html">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

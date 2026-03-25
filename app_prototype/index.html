@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221610",
+                        "card-dark": "#1A1A1A",
+                        "nav-dark": "#111111",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<!-- 1. Sticky Header & Search -->
+<header class="sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md pb-3">
+<div class="flex items-center justify-between h-16 px-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div class="flex flex-col">
+<p class="text-[10px] uppercase tracking-wider text-slate-500 dark:text-slate-400 font-bold">Delivering to</p>
+<button class="flex items-center text-sm font-bold text-slate-900 dark:text-white">
+                        Meerut <span class="material-symbols-outlined text-sm ml-1">expand_more</span>
+</button>
+</div>
+</div>
+<button class="relative p-2 rounded-full hover:bg-slate-200 dark:hover:bg-white/10">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full border-2 border-background-dark"></span>
+</button>
+</div>
+<div class="px-4">
+<div class="flex items-center bg-slate-200 dark:bg-card-dark rounded-full px-4 py-2 border border-transparent focus-within:border-primary/50 transition-all shadow-inner">
+<span class="material-symbols-outlined text-slate-500 mr-2 text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full placeholder:text-slate-500 text-slate-900 dark:text-white" placeholder="Search shoes, brands, stores..." type="text"/>
+</div>
+</div>
+</header>
+<main class="pb-24">
+<!-- 2. Hero Carousel -->
+<section class="px-4 py-4">
+<div class="relative w-full h-[220px] rounded-xl overflow-hidden group shadow-2xl">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Cinematic high fidelity photo of red Nike sneakers" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB3IBdExAx1Y7kL6XSLGn3asiGXi0M3T11r405a33mtqliuqdEwMpk3sUQ_yilqt89il8gpX5aaFuSs20YcmGI24V7cn39wt-fhv8qEUzNdGz8p-uzAXDa8bW57VPHcPBRMkGzfHnVtWWTuNY4hmdy6YgD4kxOvvXsYRlHgBviGHuvEeqibBZMuXjQdW3v-Qyyn9qA8BDaptQpCAJhnifpFn_pqcGB-SnOl3XPbRfgclLx7e805CLcAwXPQhd8QkFf3dPLrU0Y9mgQ')">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+</div>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-white text-[10px] font-black px-2 py-1 rounded tracking-tighter flex items-center gap-1 shadow-lg">
+<span class="material-symbols-outlined text-[12px] fill-1">local_fire_department</span>
+                        TRENDING LOCAL DROPS
+                    </span>
+</div>
+<div class="absolute bottom-6 left-4 right-4">
+<h2 class="text-2xl font-bold text-white mb-1">Nike Air Force 1 Low</h2>
+<p class="text-slate-300 text-sm mb-4">Available at 3 stores near you</p>
+<button onclick="window.location.href='product.html'" class="bg-primary hover:bg-primary/90 text-white font-bold py-2.5 px-6 rounded-full text-sm shadow-lg transition-transform active:scale-95">
+                        Order Now
+                    </button>
+</div>
+<!-- Dot Pagination -->
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-1.5">
+<div class="w-6 h-1 rounded-full bg-primary"></div>
+<div class="w-1.5 h-1 rounded-full bg-white/40"></div>
+<div class="w-1.5 h-1 rounded-full bg-white/40"></div>
+</div>
+</div>
+</section>
+<!-- 3. Category Pills -->
+<section class="flex gap-3 px-4 py-2 overflow-x-auto no-scrollbar items-center">
+<button class="h-9 px-6 shrink-0 flex items-center justify-center rounded-full bg-primary text-white text-sm font-semibold shadow-md shadow-primary/20">All</button>
+<button class="h-9 px-6 shrink-0 flex items-center justify-center rounded-full bg-slate-200 dark:bg-card-dark text-slate-600 dark:text-slate-400 text-sm font-medium hover:bg-primary/20 transition-colors">Sneakers</button>
+<button class="h-9 px-6 shrink-0 flex items-center justify-center rounded-full bg-slate-200 dark:bg-card-dark text-slate-600 dark:text-slate-400 text-sm font-medium hover:bg-primary/20 transition-colors">Ethnic</button>
+<button class="h-9 px-6 shrink-0 flex items-center justify-center rounded-full bg-slate-200 dark:bg-card-dark text-slate-600 dark:text-slate-400 text-sm font-medium hover:bg-primary/20 transition-colors">Formal</button>
+<button class="h-9 px-6 shrink-0 flex items-center justify-center rounded-full bg-slate-200 dark:bg-card-dark text-slate-600 dark:text-slate-400 text-sm font-medium hover:bg-primary/20 transition-colors">Sports</button>
+<button class="h-9 px-6 shrink-0 flex items-center justify-center rounded-full bg-slate-200 dark:bg-card-dark text-slate-600 dark:text-slate-400 text-sm font-medium hover:bg-primary/20 transition-colors">Heels</button>
+</section>
+<!-- 4. Section Header -->
+<section class="px-4 mt-8 mb-4 flex items-center justify-between">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white tracking-tight">Top Rated Near You</h3>
+<a class="text-sm font-bold text-primary flex items-center hover:opacity-80" href="#">See All <span class="material-symbols-outlined text-sm ml-0.5">arrow_forward</span></a>
+</section>
+<!-- 5. Vertical Seller Cards -->
+<section class="px-4 grid grid-cols-1 gap-6">
+<!-- Card 1 -->
+<div class="bg-white dark:bg-card-dark rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 shadow-xl">
+<div class="relative h-44 w-full bg-cover bg-center" data-alt="High-end sneaker boutique display" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_z_VvhP1URYrk9S4UisTu8I5qvXPpxh2Mgr6s126mmi0G9F2sWT_y1Mf0ocMPCcdLxlbQ4p6UUNrnb9-79NZA05-YOWRa0t2O1RF46CVcM_nZQde7AemQrwspFsbe_nxEp1VsUfXXL7VgBkQNt5_tCjePVHer17CTYXf0lZ0Dy4sfsS0ZPd5uHT_meIVNAAtD1Yumtjk2sLuZCRVEG98pIWIi49gXaRnUOBBokcXcHUP0HeYLBQv9QRsrca8yKkEA52dnC2TrbfE')">
+<div class="absolute top-3 right-3 bg-emerald-500/90 text-white text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 backdrop-blur-sm shadow-lg">
+<span class="material-symbols-outlined text-[12px]">bolt</span> 25 MINS
+                    </div>
+</div>
+<div class="p-4">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-1.5">
+<h4 class="font-bold text-slate-900 dark:text-white">Sole Sanctuary</h4>
+<span class="material-symbols-outlined text-primary text-[16px] fill-1">verified</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center text-xs font-bold text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-amber-400 text-sm fill-1 mr-0.5">star</span> 4.8
+                            </div>
+<div class="w-1 h-1 bg-slate-500 rounded-full"></div>
+<div class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">312 orders</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-1">Best for: Premium Jordans &amp; Adidas Yeezy</p>
+<a class="text-sm font-bold text-primary hover:underline" href="store.html">View Store →</a>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white dark:bg-card-dark rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 shadow-xl opacity-90">
+<div class="relative h-44 w-full bg-cover bg-center" data-alt="Collection of colorful fashion sneakers" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtS_Ixznw8A6NjrI3Bby4w48kkEPbggvyTszzW9nHhw6SUKtcxskGVHuD3sMsNxm7HgUXbLRVjGhMChEXsgPRksVRmHdniEzDJpQh8Fc9ceQ7aQ4o3qhuc1wJbppvZt6WVDmlxbsrE8g5bc25_J_47mlCUB-Hz9-_KEqCtF9j2g67H_x4X7R29BOgHnHbpKjSQGrWzuNO1u29ryyTLRYdkdMfCxUsar3xrqK47JMJVQof5Fdt5Gybe_GUdOxJ8Jt-8h4sNbSPCzS8')">
+<div class="absolute top-3 right-3 bg-emerald-500/90 text-white text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 backdrop-blur-sm shadow-lg">
+<span class="material-symbols-outlined text-[12px]">bolt</span> 18 MINS
+                    </div>
+</div>
+<div class="p-4">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-1.5">
+<h4 class="font-bold text-slate-900 dark:text-white">Laces &amp; Leather</h4>
+<span class="material-symbols-outlined text-primary text-[16px] fill-1">verified</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center text-xs font-bold text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-amber-400 text-sm fill-1 mr-0.5">star</span> 4.9
+                            </div>
+<div class="w-1 h-1 bg-slate-500 rounded-full"></div>
+<div class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">1.2k orders</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-1">Exquisite formal collection for weddings</p>
+<a class="text-sm font-bold text-primary hover:underline" href="store.html">View Store →</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 6. Sticky Bottom Nav -->
+<nav class="fixed bottom-0 left-0 right-0 h-20 bg-slate-100 dark:bg-nav-dark border-t border-slate-300 dark:border-white/10 px-6 z-50">
+<div class="flex items-center justify-between h-full max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-primary" href="index.html">
+<span class="material-symbols-outlined fill-1">home</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="ai_recommender.html">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Search</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 relative hover:text-primary transition-colors" href="tracking.html">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[9px] font-bold w-4 h-4 rounded-full flex items-center justify-center border-2 border-slate-100 dark:border-nav-dark">2</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Cart</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="profile.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

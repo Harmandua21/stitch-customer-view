@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF5C00",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#0D0D0D",
+                        "surface": "#1A1A1A",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0D0D0D;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .diagonal-strike {
+            background: linear-gradient(to top right, transparent 45%, #444 45%, #444 55%, transparent 55%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-dark text-slate-100 antialiased">
+<div class="relative mx-auto min-h-screen max-w-[375px] bg-background-dark overflow-x-hidden pb-24">
+<!-- Image Gallery Section -->
+<div class="relative h-[300px] w-full bg-surface flex flex-col items-center justify-center overflow-hidden">
+<!-- Top Controls -->
+<div class="absolute top-4 left-4 right-4 z-20 flex justify-between items-center">
+<button onclick="window.location.href='store.html'" class="flex h-10 w-10 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur-md">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="flex gap-2">
+<div class="flex items-center gap-1 rounded-full bg-black/60 px-3 py-1 text-[11px] font-bold text-white backdrop-blur-md">
+<span class="text-primary">🔥</span> 8 sold today
+                    </div>
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur-md">
+<span class="material-symbols-outlined text-[24px]">favorite</span>
+</button>
+</div>
+</div>
+<!-- Product Image -->
+<div class="relative flex h-full w-full items-center justify-center p-8">
+<img alt="Nike Air Force 1 Low Red" class="h-auto max-w-full drop-shadow-[0_10px_30px_rgba(255,92,0,0.3)]" data-alt="Red Nike Air Force 1 sneakers on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjKHp9Q5cDabQDPWO1rrariaugMbFck9pRpkPwyYz_d2WHkgqyNJfJezmJOwEZ53ucLvVH1mgWPCI1VGRf-KahD0yR6-BvZW8k-E6NwektnjX7EEjWXMIhlH3rlDa3HS5XrjghyOCe_ZZfonBPeZ-3qDE6pnPxibOxR28H5w0E34SXn5rM5HfIS9F6__z8Hcd4jm3JaSwds5ie0kqw5OFO5BBq5paUJ-caeTsAOHXKCnLCl4p7rnB9Ts6ncyWq86fVnqRb8CO3NXs"/>
+</div>
+<!-- Pagination Dots -->
+<div class="absolute bottom-4 flex gap-1.5">
+<div class="h-1.5 w-1.5 rounded-full bg-primary"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-white/20"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-white/20"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-white/20"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-white/20"></div>
+</div>
+</div>
+<!-- Product Info Section -->
+<div class="px-4 pt-6">
+<span class="text-[11px] font-bold tracking-[0.1em] text-primary uppercase">NIKE</span>
+<h1 class="mt-1 text-2xl font-bold text-white">Air Force 1 Low '07</h1>
+<div class="mt-2 flex items-center gap-2 flex-wrap">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-yellow-500 fill-current">star</span>
+<span class="text-sm font-medium text-white">4.7</span>
+</div>
+<span class="text-xs text-slate-500">•</span>
+<span class="text-sm text-slate-400 underline decoration-slate-600">89 reviews</span>
+<div class="ml-2 rounded-md bg-white/5 px-2 py-1 text-[11px] font-medium text-slate-400">
+                    Trending in Meerut
+                </div>
+</div>
+<div class="mt-4 flex items-baseline gap-3">
+<span class="text-2xl font-bold text-white">₹7,495</span>
+<span class="text-sm text-slate-500 line-through">₹8,999</span>
+<span class="rounded bg-green-500/10 px-1.5 py-0.5 text-[10px] font-bold text-green-500 uppercase tracking-tight">17% OFF</span>
+</div>
+</div>
+<!-- Size Selector -->
+<div class="mt-8 px-4">
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-semibold text-white">Select Size</h3>
+<button class="text-xs font-medium text-primary flex items-center gap-1">
+                    Size Guide <span class="material-symbols-outlined text-[14px]">arrow_right_alt</span>
+</button>
+</div>
+<div class="mt-4 grid grid-cols-5 gap-2">
+<!-- Size Pills -->
+<div class="flex h-10 items-center justify-center rounded-lg border border-white/10 text-xs font-medium text-white">6</div>
+<div class="flex h-10 items-center justify-center rounded-lg border border-white/10 text-xs font-medium text-white">6.5</div>
+<!-- Out of stock -->
+<div class="relative flex h-10 items-center justify-center rounded-lg border border-white/5 text-xs font-medium text-slate-600 diagonal-strike overflow-hidden">7</div>
+<div class="flex h-10 items-center justify-center rounded-lg border border-white/10 text-xs font-medium text-white">7.5</div>
+<div class="flex h-10 items-center justify-center rounded-lg border border-white/10 text-xs font-medium text-white">8</div>
+<div class="flex h-10 items-center justify-center rounded-lg border border-white/10 text-xs font-medium text-white">8.5</div>
+<!-- Selected -->
+<div class="flex h-10 items-center justify-center rounded-lg bg-primary text-xs font-bold text-white shadow-[0_4px_12px_rgba(255,92,0,0.3)]">9</div>
+<div class="flex h-10 items-center justify-center rounded-lg border border-white/10 text-xs font-medium text-white">9.5</div>
+<div class="flex h-10 items-center justify-center rounded-lg border border-white/10 text-xs font-medium text-white">10</div>
+<div class="flex h-10 items-center justify-center rounded-lg border border-white/10 text-xs font-medium text-white">11</div>
+</div>
+</div>
+<!-- Store Info Strip -->
+<div class="mt-8 px-4">
+<div class="rounded-xl bg-surface p-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-slate-800 flex items-center justify-center overflow-hidden border border-white/10">
+<span class="material-symbols-outlined text-white">store</span>
+</div>
+<div>
+<h4 class="text-sm font-bold text-white">Sole Sanctuary</h4>
+<div class="mt-0.5 flex items-center gap-2 text-[11px] text-slate-400">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">schedule</span> 25 mins</span>
+<span>•</span>
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">location_on</span> 2.1 km away</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-yellow-500 fill-current">star</span>
+<span class="text-sm font-bold text-white">4.8</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Description Section -->
+<div class="mt-8 px-4">
+<button class="flex w-full items-center justify-between text-sm font-semibold text-white">
+                About this shoe
+                <span class="material-symbols-outlined">expand_more</span>
+</button>
+<p class="mt-2 text-sm leading-relaxed text-slate-400">
+                The Nike Air Force 1 Low '07 stays true to its roots with iconic AF-1 style and Nike Air cushioning for all-day comfort. Legendary hoops style...
+            </p>
+</div>
+<!-- Sticky Bottom Bar -->
+<div class="fixed bottom-0 left-1/2 w-full max-w-[375px] -translate-x-1/2 bg-[#111111] px-4 py-4 backdrop-blur-md border-t border-white/5 z-50">
+<div class="flex items-center justify-between gap-4">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-slate-500">Total Price</span>
+<span class="text-lg font-bold text-white leading-none">₹7,495</span>
+</div>
+<div class="flex flex-1 gap-2">
+<button onclick="window.location.href='saved.html'" class="flex h-12 flex-1 items-center justify-center rounded-lg border border-primary text-sm font-bold text-primary">
+                        Add to Cart
+                    </button>
+<button onclick="window.location.href='tracking.html'" class="flex h-12 flex-1 items-center justify-center rounded-lg bg-primary text-sm font-bold text-white shadow-lg shadow-primary/20">
+                        Buy Now
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

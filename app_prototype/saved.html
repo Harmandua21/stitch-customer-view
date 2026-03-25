@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF5C00", // Electric Orange
+                        "background-dark": "#0D0D0D",
+                        "surface": "#1A1A1A",
+                        "card-inner": "#222222",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0D0D0D;
+            color: white;
+        }
+        .custom-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col items-center justify-start min-h-screen">
+<!-- Mobile Container -->
+<div class="relative w-[375px] min-h-[812px] bg-background-dark flex flex-col overflow-hidden">
+<!-- STICKY HEADER -->
+<header class="sticky top-0 z-50 flex items-center justify-between h-[64px] px-4 bg-background-dark/95 backdrop-blur-sm border-b border-white/5">
+<button onclick="window.location.href='index.html'" class="flex items-center justify-center w-10 h-10">
+<span class="material-symbols-outlined text-white">arrow_back</span>
+</button>
+<h1 class="text-[20px] font-bold text-white">Saved</h1>
+<button class="flex items-center justify-center w-10 h-10">
+<span class="material-symbols-outlined text-slate-400">edit</span>
+</button>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto hide-scrollbar pb-24">
+<!-- SEGMENTED CONTROL -->
+<div class="px-4 py-4">
+<div class="flex p-1 bg-surface rounded-full">
+<button class="flex-1 py-2 text-sm font-semibold rounded-full bg-primary text-white">
+                        Footwear
+                    </button>
+<button class="flex-1 py-2 text-sm font-semibold rounded-full text-slate-400">
+                        Stores
+                    </button>
+</div>
+</div>
+<!-- SORT/FILTER ROW -->
+<div class="flex items-center justify-between px-4 py-2">
+<span class="text-sm font-medium text-slate-400">24 saved items</span>
+<div class="flex gap-2">
+<button class="flex items-center gap-1 px-3 py-1 text-xs font-semibold rounded-full bg-surface text-white border border-white/10">
+                        Sort <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<button class="flex items-center gap-1 px-3 py-1 text-xs font-semibold rounded-full bg-surface text-white border border-white/10">
+                        Filter <span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+<!-- PRODUCT GRID -->
+<div class="grid grid-cols-2 gap-3 px-4 py-4">
+<!-- Product Card 1 -->
+<div onclick="window.location.href='product.html'" class="bg-surface rounded-xl flex flex-col overflow-hidden custom-shadow border border-white/5 cursor-pointer">
+<div class="relative h-[160px] bg-card-inner flex items-center justify-center p-4">
+<span class="absolute top-2 left-2 px-1.5 py-0.5 bg-green-500 text-[10px] font-bold text-black rounded">17% OFF</span>
+<button class="absolute top-2 right-2 flex items-center justify-center w-7 h-7 rounded-full bg-black/20 backdrop-blur-md">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1">favorite</span>
+</button>
+<img class="max-w-full max-h-full object-contain rotate-[-15deg]" data-alt="Nike Air Force 1 Low white sneakers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4OaU2LKxtkc7vO_dtON8GffW-OQCGtfALcZ6-m8UtXqRrNCM7FGX5geBUpXAWejHAAA2MWLGMnBlNTGQbD8ZofD4d0bzSjoR_-utSYHzaUNU-Lg7d2SXIgTpMil0zKnfmx8dX9eC2w6IjvK3KwHYlGV1uXVM5YrfoGyfUU23UjWzVzyq4i2hxdJbuPjpWjk71W0OojWmVgOLrWEpkPx3NRdG5tmKYRJlaZNNH_hYsCLSaeIzHQIvaHa9Asz9j4oBtdRUwWu414PY"/>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 bg-green-500/10 border border-green-500/30 rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-green-500 text-[10px]">bolt</span>
+<span class="text-green-500 text-[10px] font-bold">25 min</span>
+</div>
+</div>
+<div class="p-3 flex flex-col">
+<span class="text-[10px] font-bold text-primary tracking-wider">NIKE</span>
+<h3 class="text-[13px] font-bold text-white leading-tight mb-1 truncate">Air Force 1 Low '07</h3>
+<div class="flex items-center gap-2 mb-2">
+<span class="text-white font-bold text-sm">₹7,495</span>
+<span class="text-slate-500 text-[11px] line-through">₹8,995</span>
+</div>
+<div class="flex gap-1 mb-3">
+<div class="w-6 h-6 flex items-center justify-center rounded text-[10px] bg-slate-800 text-slate-400">8</div>
+<div class="w-6 h-6 flex items-center justify-center rounded text-[10px] bg-primary text-white font-bold">9</div>
+<div class="w-6 h-6 flex items-center justify-center rounded text-[10px] bg-slate-800 text-slate-400">10</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="text-[10px] text-slate-400 truncate max-w-[80px]">Sole Sanctuary</span>
+<span class="material-symbols-outlined text-primary text-[12px]">verified</span>
+</div>
+<button class="w-7 h-7 flex items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface rounded-xl flex flex-col overflow-hidden custom-shadow border border-white/5">
+<div class="relative h-[160px] bg-card-inner flex items-center justify-center p-4">
+<button class="absolute top-2 right-2 flex items-center justify-center w-7 h-7 rounded-full bg-black/20 backdrop-blur-md">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1">favorite</span>
+</button>
+<img class="max-w-full max-h-full object-contain rotate-[-15deg]" data-alt="Air Jordan 1 High retro sneakers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIeMr02fhMWSSX0PDsG6mFvFVCPqF2FOFStbrAGa4oxglsnBFlzkeiWInoBjOwgP26ckTht2F7R-5X067CgAM1SdgywauNiguY-tv-op_UV7oTVIc5kW8JQP6D_Hgo76GY3vJzGE_Fodj3-En3i3jTAu-7fdvvxTsySHtjPiz2aR_75zYbwXuEmWZ92ktRsdouM2sPbfoV3XiCZsrtt_ZST9F5poOBHuYz4VjYmFBOdgaulS8RoEJ18eP5RMdJcxg74cfezCdiJzQ"/>
+<div class="absolute bottom-2 right-2 px-1.5 py-0.5 bg-green-500/10 border border-green-500/30 rounded flex items-center gap-1">
+<span class="material-symbols-outlined text-green-500 text-[10px]">bolt</span>
+<span class="text-green-500 text-[10px] font-bold">35 min</span>
+</div>
+</div>
+<div class="p-3 flex flex-col">
+<span class="text-[10px] font-bold text-primary tracking-wider">JORDAN</span>
+<h3 class="text-[13px] font-bold text-white leading-tight mb-1 truncate">AJ1 Retro High OG</h3>
+<div class="flex items-center gap-2 mb-2">
+<span class="text-white font-bold text-sm">₹16,995</span>
+</div>
+<div class="flex gap-1 mb-3">
+<div class="w-6 h-6 flex items-center justify-center rounded text-[10px] bg-primary text-white font-bold">9</div>
+<div class="w-6 h-6 flex items-center justify-center rounded text-[10px] bg-slate-800 text-slate-400">10</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="text-[10px] text-slate-400 truncate max-w-[80px]">The Hype Lab</span>
+<span class="material-symbols-outlined text-primary text-[12px]">verified</span>
+</div>
+<button class="w-7 h-7 flex items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface rounded-xl flex flex-col overflow-hidden custom-shadow border border-white/5">
+<div class="relative h-[160px] bg-card-inner flex items-center justify-center p-4">
+<span class="absolute top-2 left-2 px-1.5 py-0.5 bg-green-500 text-[10px] font-bold text-black rounded">10% OFF</span>
+<button class="absolute top-2 right-2 flex items-center justify-center w-7 h-7 rounded-full bg-black/20 backdrop-blur-md">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1">favorite</span>
+</button>
+<img class="max-w-full max-h-full object-contain" data-alt="Adidas Forum Low classic sneakers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzGN1rrqtIXvNcp1fcZUC4lJJ2d2crTt_FJbAQs0ApIg8PRtQkgWYINie7_Bg81D4twElygxM9fT12RYDojkYNfYo-TrBBpvE_PyeQivZEAlR-ClYMzt8JjK9-ild1HV69DrC-Yk1nDypyMiaIOzPR5vC-Wv9Y1yTVACUkfP19pG2tPsE5EONpsm29DVhRqmVDYHW_UF_TDD_ufzLyuMv2lFK8LXSp5lNG29o5AM1JdIhAigDo3uJ6M-iCtVAxJJxEWlX1tb9IX2U"/>
+</div>
+<div class="p-3 flex flex-col">
+<span class="text-[10px] font-bold text-primary tracking-wider">ADIDAS</span>
+<h3 class="text-[13px] font-bold text-white leading-tight mb-1 truncate">Forum Low Classic</h3>
+<div class="flex items-center gap-2 mb-2">
+<span class="text-white font-bold text-sm">₹8,549</span>
+<span class="text-slate-500 text-[11px] line-through">₹9,499</span>
+</div>
+<div class="flex gap-1 mb-3">
+<div class="w-6 h-6 flex items-center justify-center rounded text-[10px] bg-primary text-white font-bold">9</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="text-[10px] text-slate-400 truncate max-w-[80px]">Sole Sanctuary</span>
+<span class="material-symbols-outlined text-primary text-[12px]">verified</span>
+</div>
+<button class="w-7 h-7 flex items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-surface rounded-xl flex flex-col overflow-hidden custom-shadow border border-white/5 opacity-80">
+<div class="relative h-[160px] bg-card-inner flex items-center justify-center p-4">
+<button class="absolute top-2 right-2 flex items-center justify-center w-7 h-7 rounded-full bg-black/20 backdrop-blur-md">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1">favorite</span>
+</button>
+<img class="max-w-full max-h-full object-contain" data-alt="New Balance 550 stylish shoes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv3Ism3--oNRAVDOdxIlY8z841Rx-L1sywwkwqUZK68CanWeJTnCihkavKlannv3udg6hUeNkOryH54MBcQmN0IovHBAieLLDd0jClypPFaDesKdU2mcH0To4IYxwUhAnAhpbHboz3b7h5rwukKyqX9zLPc1-jX-aw2sPKC4QKT6FQHM_RablB2_7-GwDi2KB2WXSeBYD0LB2p9TK6b2IvH_Jrz2GLn3F4ne8O2L7tnkBH6SHrSIuGxdczcFe7yWgkMpzboBvuwqw"/>
+</div>
+<div class="p-3 flex flex-col">
+<span class="text-[10px] font-bold text-primary tracking-wider">NEW BALANCE</span>
+<h3 class="text-[13px] font-bold text-white leading-tight mb-1 truncate">NB 550 White/Grey</h3>
+<div class="flex items-center gap-2 mb-2">
+<span class="text-white font-bold text-sm">₹14,999</span>
+</div>
+<div class="flex gap-1 mb-3">
+<div class="w-6 h-6 flex items-center justify-center rounded text-[10px] bg-primary text-white font-bold">9</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="text-[10px] text-slate-400 truncate max-w-[80px]">Sole Sanctuary</span>
+<span class="material-symbols-outlined text-primary text-[12px]">verified</span>
+</div>
+<button class="w-7 h-7 flex items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty State/Add more -->
+<div class="flex flex-col items-center justify-center h-[280px] border-2 border-dashed border-white/10 rounded-xl bg-surface/30">
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-primary/20 text-primary mb-2">
+<span class="material-symbols-outlined">add</span>
+</div>
+<p class="text-sm font-medium text-slate-500">Add more</p>
+</div>
+</div>
+<!-- STORES TAB PREVIEW -->
+<div class="px-4 py-6 border-t border-white/5">
+<h2 class="text-sm font-bold text-white mb-4">Saved Stores</h2>
+<div class="flex items-center gap-3 p-3 bg-surface rounded-xl custom-shadow border border-white/5">
+<div class="w-12 h-12 rounded-lg bg-card-inner flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-50" data-alt="Store interior view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEeTlEZMxsLqHWOoGB2TaMd-kIG1h0BlALlacIYRSeSFxh-Vu7Uw_55Z37kTVqJn4uvUaDDM2K6grt18JMRPsH6Fh__a17fVhX2saiXuUbn5XQzxInVpXZ7Sj1Pkkn8YPsKY4bJZDUXEvL37OZjVTihlBDrt9NPvhWSMRF72xHYqKLnYRQsauK7ynnCbYe6haOTmTfJDemg0uSFHWtHVcXRut_zWhACSPVcN7TCQhRULfO_d1Ts-KYpJUxv-dkIzak5R1imIq0vXU"/>
+</div>
+<div class="flex-1 flex flex-col">
+<div class="flex items-center gap-1">
+<span class="text-sm font-bold text-white">Sole Sanctuary</span>
+<span class="material-symbols-outlined text-primary text-[14px]">verified</span>
+</div>
+<div class="flex items-center gap-2 text-[11px] text-slate-500 mt-0.5">
+<span class="flex items-center gap-0.5 text-yellow-500"><span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1">star</span> 4.8</span>
+<span>•</span>
+<span>Connaught Place</span>
+</div>
+<div class="flex items-center gap-1 mt-1 text-green-500 font-bold text-[10px]">
+<span class="material-symbols-outlined text-[12px]">bolt</span>
+                            25 min delivery
+                        </div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1">favorite</span>
+<a class="text-[11px] font-bold text-primary flex items-center" href="store.html">View <span class="material-symbols-outlined text-[12px]">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</main>
+<!-- BOTTOM NAV BAR -->
+<nav class="absolute bottom-0 left-0 right-0 flex h-[76px] items-center justify-around bg-[#0D0D0D]/95 backdrop-blur-md border-t border-white/10 px-4 pb-4">
+<a class="flex flex-col items-center justify-center gap-1 text-slate-500" href="index.html">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-slate-500" href="tracking.html">
+<span class="material-symbols-outlined text-[24px]">receipt_long</span>
+<span class="text-[10px] font-medium">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-slate-500" href="ai_recommender.html">
+<span class="material-symbols-outlined text-[24px]">search</span>
+<span class="text-[10px] font-medium">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary" href="saved.html">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1">favorite</span>
+<span class="text-[10px] font-medium">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-slate-500" href="profile.html">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>
